@@ -13,10 +13,32 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-11-28T19:18:45+00:00",
-  "total": 36
+  "generated_at": "2026-11-29T00:55:52+00:00",
+  "total": 37
  },
  "listings": [
+  {
+   "site": "olx",
+   "site_id": "674027162",
+   "titulo": "Aluguer de apartamento T2 perto Hospital são João",
+   "tipologia": "T2",
+   "preco": 1100,
+   "url": "https://www.olx.pt/d/anuncio/aluguer-de-apartamento-t2-perto-hospital-so-joo-IDJC9fQ.html",
+   "rua": null,
+   "freguesia": "Paranhos",
+   "concelho": "Porto",
+   "area_m2": 70,
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/zfnqc0amschy-PT/image;s=4128x2322",
+   "lat": 41.17627,
+   "lon": -8.60747,
+   "dist_km": 2.098468035484104,
+   "tempo_min": 25.18161642580925,
+   "geo_preciso": false,
+   "uid": "olx:674027162",
+   "first_seen": "2026-11-29T00:55:49+00:00",
+   "notified": true,
+   "last_seen": "2026-11-29T00:55:49+00:00"
+  },
   {
    "site": "olx",
    "site_id": "675845342",
@@ -37,7 +59,7 @@
    "uid": "olx:675845342",
    "first_seen": "2026-11-28T02:22:22+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:42+00:00"
+   "last_seen": "2026-11-29T00:55:49+00:00"
   },
   {
    "site": "olx",
@@ -59,7 +81,7 @@
    "uid": "olx:675829101",
    "first_seen": "2026-11-27T19:15:57+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:42+00:00"
+   "last_seen": "2026-11-29T00:55:49+00:00"
   },
   {
    "site": "olx",
@@ -81,7 +103,7 @@
    "uid": "olx:669587448",
    "first_seen": "2026-11-27T09:17:00+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:42+00:00"
+   "last_seen": "2026-11-29T00:55:49+00:00"
   },
   {
    "site": "olx",
@@ -138,7 +160,7 @@
    "freguesia": "Paranhos",
    "concelho": "Porto",
    "area_m2": 80,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/i5bwu40m53c53-PT/image;s=1280x960",
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/8jf0dipgn1l42-PT/image;s=1280x960",
    "lat": 41.173244,
    "lon": -8.60553,
    "dist_km": 1.9129020902321732,
@@ -147,7 +169,7 @@
    "uid": "olx:675651514",
    "first_seen": "2026-11-22T01:47:45+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:42+00:00"
+   "last_seen": "2026-11-29T00:55:49+00:00"
   },
   {
    "site": "olx",
@@ -169,7 +191,7 @@
    "uid": "olx:675537158",
    "first_seen": "2026-11-20T18:08:14+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:42+00:00"
+   "last_seen": "2026-11-29T00:55:49+00:00"
   },
   {
    "site": "casasapo",
@@ -213,7 +235,7 @@
    "uid": "olx:675507053",
    "first_seen": "2026-11-17T22:02:00+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:42+00:00"
+   "last_seen": "2026-11-29T00:55:49+00:00"
   },
   {
    "site": "imovirtual",
@@ -235,7 +257,7 @@
    "uid": "imovirtual:19359664",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:35+00:00"
+   "last_seen": "2026-11-29T00:55:42+00:00"
   },
   {
    "site": "imovirtual",
@@ -257,7 +279,7 @@
    "uid": "imovirtual:19329233",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:35+00:00"
+   "last_seen": "2026-11-29T00:55:42+00:00"
   },
   {
    "site": "olx",
@@ -521,7 +543,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:35+00:00"
+   "last_seen": "2026-11-29T00:55:42+00:00"
   },
   {
    "site": "casasapo",
@@ -565,7 +587,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:35+00:00"
+   "last_seen": "2026-11-29T00:55:42+00:00"
   },
   {
    "site": "casasapo",
@@ -609,7 +631,7 @@
    "uid": "imovirtual:19333354",
    "first_seen": "2026-11-02T21:03:51+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:35+00:00"
+   "last_seen": "2026-11-29T00:55:42+00:00"
   },
   {
    "site": "casasapo",
@@ -741,7 +763,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:35+00:00"
+   "last_seen": "2026-11-29T00:55:42+00:00"
   },
   {
    "site": "imovirtual",
@@ -785,7 +807,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:35+00:00"
+   "last_seen": "2026-11-29T00:55:42+00:00"
   },
   {
    "site": "imovirtual",
@@ -807,7 +829,7 @@
    "uid": "imovirtual:19192706",
    "first_seen": "2026-07-13T14:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-11-28T19:18:35+00:00"
+   "last_seen": "2026-11-29T00:55:42+00:00"
   }
  ]
 }
