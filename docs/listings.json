@@ -13,10 +13,32 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-11-29T08:10:20+00:00",
+  "generated_at": "2026-11-29T17:18:18+00:00",
   "total": 37
  },
  "listings": [
+  {
+   "site": "olx",
+   "site_id": "674937360",
+   "titulo": "Comfortable 2 bedroom apartment in Porto",
+   "tipologia": "T2",
+   "preco": 1080,
+   "url": "https://www.olx.pt/d/anuncio/comfortable-2-bedroom-apartment-in-porto-IDJFY2s.html",
+   "rua": null,
+   "freguesia": "Bonfim",
+   "concelho": "Porto",
+   "area_m2": 88,
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/xenw1uqvb4p91-PT/image;s=850x568",
+   "lat": 41.16513,
+   "lon": -8.600558,
+   "dist_km": 2.014474030479734,
+   "tempo_min": 24.17368836575681,
+   "geo_preciso": true,
+   "uid": "olx:674937360",
+   "first_seen": "2026-11-29T17:18:13+00:00",
+   "notified": true,
+   "last_seen": "2026-11-29T17:18:13+00:00"
+  },
   {
    "site": "olx",
    "site_id": "674027162",
@@ -37,7 +59,7 @@
    "uid": "olx:674027162",
    "first_seen": "2026-11-29T00:55:49+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:14+00:00"
+   "last_seen": "2026-11-29T17:18:13+00:00"
   },
   {
    "site": "olx",
@@ -59,7 +81,7 @@
    "uid": "olx:675845342",
    "first_seen": "2026-11-28T02:22:22+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:14+00:00"
+   "last_seen": "2026-11-29T17:18:13+00:00"
   },
   {
    "site": "olx",
@@ -169,7 +191,7 @@
    "uid": "olx:675651514",
    "first_seen": "2026-11-22T01:47:45+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:14+00:00"
+   "last_seen": "2026-11-29T17:18:13+00:00"
   },
   {
    "site": "olx",
@@ -191,7 +213,7 @@
    "uid": "olx:675537158",
    "first_seen": "2026-11-20T18:08:14+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:14+00:00"
+   "last_seen": "2026-11-29T17:18:13+00:00"
   },
   {
    "site": "casasapo",
@@ -213,7 +235,7 @@
    "uid": "casasapo:1e8692be-e2ad-11f1-9aaf-060000000054",
    "first_seen": "2026-11-17T22:02:07+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:20+00:00"
+   "last_seen": "2026-11-29T17:18:18+00:00"
   },
   {
    "site": "olx",
@@ -226,7 +248,7 @@
    "freguesia": "Paranhos",
    "concelho": "Porto",
    "area_m2": 87,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/x4dulcvookr42-PT/image;s=1280x850",
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/zwwl0rehvjp9-PT/image;s=1280x850",
    "lat": 41.167423,
    "lon": -8.596561,
    "dist_km": 1.4809918994050728,
@@ -235,7 +257,7 @@
    "uid": "olx:675507053",
    "first_seen": "2026-11-17T22:02:00+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:14+00:00"
+   "last_seen": "2026-11-29T17:18:13+00:00"
   },
   {
    "site": "imovirtual",
@@ -257,7 +279,7 @@
    "uid": "imovirtual:19359664",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:07+00:00"
+   "last_seen": "2026-11-29T17:18:05+00:00"
   },
   {
    "site": "imovirtual",
@@ -279,7 +301,7 @@
    "uid": "imovirtual:19329233",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:07+00:00"
+   "last_seen": "2026-11-29T17:18:05+00:00"
   },
   {
    "site": "olx",
@@ -543,7 +565,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:07+00:00"
+   "last_seen": "2026-11-29T17:18:05+00:00"
   },
   {
    "site": "casasapo",
@@ -565,7 +587,7 @@
    "uid": "casasapo:86400a45-dcaf-4787-942c-8702c1c188ad",
    "first_seen": "2026-11-09T17:58:34+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:20+00:00"
+   "last_seen": "2026-11-29T17:18:18+00:00"
   },
   {
    "site": "imovirtual",
@@ -587,7 +609,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:07+00:00"
+   "last_seen": "2026-11-29T17:18:05+00:00"
   },
   {
    "site": "casasapo",
@@ -631,7 +653,7 @@
    "uid": "imovirtual:19333354",
    "first_seen": "2026-11-02T21:03:51+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:07+00:00"
+   "last_seen": "2026-11-29T17:18:05+00:00"
   },
   {
    "site": "casasapo",
@@ -701,28 +723,6 @@
   },
   {
    "site": "imovirtual",
-   "site_id": "19303966",
-   "titulo": "Apartamento T2 para arrendamento",
-   "tipologia": "T2",
-   "preco": 1100,
-   "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t2-para-arrendamento-ID1iZQi",
-   "rua": "Rua Doutor Júlio de Matos",
-   "freguesia": null,
-   "concelho": null,
-   "area_m2": 76,
-   "imagem": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImI2bW05NGs2bXpxZi1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.NM5zpznEM1uHs8SeBsbsmPbkJbdV_Pi46Vv7wYy1f2M/image;s=655x491;q=80",
-   "lat": 41.172367,
-   "lon": -8.5883351,
-   "dist_km": 0.4549555318696847,
-   "tempo_min": 5.459466382436216,
-   "geo_preciso": true,
-   "uid": "imovirtual:19303966",
-   "first_seen": "2026-10-09T19:54:08+00:00",
-   "notified": true,
-   "last_seen": "2026-10-30T10:34:10+00:00"
-  },
-  {
-   "site": "imovirtual",
    "site_id": "19285859",
    "titulo": "T2- Antas / ao Metro/ Mobilado e Equipado",
    "tipologia": "T2",
@@ -763,7 +763,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:07+00:00"
+   "last_seen": "2026-11-29T17:18:05+00:00"
   },
   {
    "site": "imovirtual",
@@ -807,7 +807,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:07+00:00"
+   "last_seen": "2026-11-29T17:18:05+00:00"
   },
   {
    "site": "imovirtual",
@@ -829,7 +829,7 @@
    "uid": "imovirtual:19192706",
    "first_seen": "2026-07-13T14:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T08:10:07+00:00"
+   "last_seen": "2026-11-29T17:18:05+00:00"
   }
  ]
 }
