@@ -13,8 +13,8 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-11-29T23:29:56+00:00",
-  "total": 37
+  "generated_at": "2026-11-30T05:07:35+00:00",
+  "total": 36
  },
  "listings": [
   {
@@ -37,7 +37,7 @@
    "uid": "olx:674937360",
    "first_seen": "2026-11-29T17:18:13+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:53+00:00"
+   "last_seen": "2026-11-30T05:07:31+00:00"
   },
   {
    "site": "olx",
@@ -59,7 +59,7 @@
    "uid": "olx:674027162",
    "first_seen": "2026-11-29T00:55:49+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:53+00:00"
+   "last_seen": "2026-11-30T05:07:31+00:00"
   },
   {
    "site": "olx",
@@ -81,7 +81,7 @@
    "uid": "olx:675845342",
    "first_seen": "2026-11-28T02:22:22+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:53+00:00"
+   "last_seen": "2026-11-30T05:07:31+00:00"
   },
   {
    "site": "olx",
@@ -191,7 +191,7 @@
    "uid": "olx:675651514",
    "first_seen": "2026-11-22T01:47:45+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:53+00:00"
+   "last_seen": "2026-11-30T05:07:31+00:00"
   },
   {
    "site": "olx",
@@ -213,7 +213,7 @@
    "uid": "olx:675537158",
    "first_seen": "2026-11-20T18:08:14+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:53+00:00"
+   "last_seen": "2026-11-30T05:07:31+00:00"
   },
   {
    "site": "casasapo",
@@ -257,7 +257,7 @@
    "uid": "olx:675507053",
    "first_seen": "2026-11-17T22:02:00+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:53+00:00"
+   "last_seen": "2026-11-30T05:07:31+00:00"
   },
   {
    "site": "imovirtual",
@@ -279,7 +279,7 @@
    "uid": "imovirtual:19359664",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:46+00:00"
+   "last_seen": "2026-11-30T05:07:25+00:00"
   },
   {
    "site": "imovirtual",
@@ -301,7 +301,7 @@
    "uid": "imovirtual:19329233",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:46+00:00"
+   "last_seen": "2026-11-30T05:07:25+00:00"
   },
   {
    "site": "olx",
@@ -565,7 +565,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:46+00:00"
+   "last_seen": "2026-11-30T05:07:25+00:00"
   },
   {
    "site": "casasapo",
@@ -609,7 +609,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:46+00:00"
+   "last_seen": "2026-11-30T05:07:25+00:00"
   },
   {
    "site": "casasapo",
@@ -653,7 +653,7 @@
    "uid": "imovirtual:19333354",
    "first_seen": "2026-11-02T21:03:51+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:46+00:00"
+   "last_seen": "2026-11-30T05:07:25+00:00"
   },
   {
    "site": "casasapo",
@@ -700,28 +700,6 @@
    "last_seen": "2026-11-12T08:57:34+00:00"
   },
   {
-   "site": "casasapo",
-   "site_id": "22238706-c3cd-11f1-9aaf-060000000054",
-   "titulo": "Apartamento T2 · Paranhos, Porto, Distrito do Porto",
-   "tipologia": "T2",
-   "preco": 1100,
-   "url": "https://casa.sapo.pt/alugar-apartamento-t2-porto-paranhos-22238706-c3cd-11f1-9aaf-060000000054.html",
-   "rua": null,
-   "freguesia": "Paranhos",
-   "concelho": "Porto",
-   "area_m2": 76,
-   "imagem": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
-   "lat": 41.1739458,
-   "lon": -8.6058236,
-   "dist_km": 1.9298523736718693,
-   "tempo_min": 23.15822848406243,
-   "geo_preciso": false,
-   "uid": "casasapo:22238706-c3cd-11f1-9aaf-060000000054",
-   "first_seen": "2026-10-09T23:42:03+00:00",
-   "notified": true,
-   "last_seen": "2026-10-31T01:14:14+00:00"
-  },
-  {
    "site": "imovirtual",
    "site_id": "19285859",
    "titulo": "T2- Antas / ao Metro/ Mobilado e Equipado",
@@ -763,7 +741,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:46+00:00"
+   "last_seen": "2026-11-30T05:07:25+00:00"
   },
   {
    "site": "imovirtual",
@@ -807,7 +785,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:46+00:00"
+   "last_seen": "2026-11-30T05:07:25+00:00"
   },
   {
    "site": "imovirtual",
@@ -829,7 +807,7 @@
    "uid": "imovirtual:19192706",
    "first_seen": "2026-07-13T14:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-11-29T23:29:46+00:00"
+   "last_seen": "2026-11-30T05:07:25+00:00"
   }
  ]
 }
