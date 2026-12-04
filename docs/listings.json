@@ -13,10 +13,98 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-03T08:28:37+00:00",
-  "total": 36
+  "generated_at": "2026-12-04T06:55:24+00:00",
+  "total": 40
  },
  "listings": [
+  {
+   "site": "olx",
+   "site_id": "672047337",
+   "titulo": "Apartamento T2, com vista para o Dragão",
+   "tipologia": "T2",
+   "preco": 980,
+   "url": "https://www.olx.pt/d/anuncio/apartamento-t2-com-vista-para-o-drago-IDJtQdb.html",
+   "rua": null,
+   "freguesia": "Campanhã",
+   "concelho": "Porto",
+   "area_m2": 96,
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/p7vnwmd7tzmu-PT/image;s=366x550",
+   "lat": 41.165222,
+   "lon": -8.573414,
+   "dist_km": 2.1920027677976934,
+   "tempo_min": 26.30403321357232,
+   "geo_preciso": true,
+   "uid": "olx:672047337",
+   "first_seen": "2026-12-04T06:55:21+00:00",
+   "notified": true,
+   "last_seen": "2026-12-04T06:55:21+00:00"
+  },
+  {
+   "site": "olx",
+   "site_id": "675039725",
+   "titulo": "T2 em Paranhos, numa localização estratégica do Porto.",
+   "tipologia": "T2",
+   "preco": 1100,
+   "url": "https://www.olx.pt/d/anuncio/t2-em-paranhos-numa-localizao-estratgica-do-porto-IDJGoFw.html",
+   "rua": null,
+   "freguesia": "Paranhos",
+   "concelho": "Porto",
+   "area_m2": 78,
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/cf0g9c67ozfp-PT/image;s=1024x768",
+   "lat": 41.17877,
+   "lon": -8.58601,
+   "dist_km": 0.5281578224569965,
+   "tempo_min": 6.337893869483958,
+   "geo_preciso": true,
+   "uid": "olx:675039725",
+   "first_seen": "2026-12-04T06:55:20+00:00",
+   "notified": true,
+   "last_seen": "2026-12-04T06:55:20+00:00"
+  },
+  {
+   "site": "olx",
+   "site_id": "675023220",
+   "titulo": "Apartamento T2 mobilado",
+   "tipologia": "T2",
+   "preco": 1000,
+   "url": "https://www.olx.pt/d/anuncio/apartamento-t2-mobilado-IDJGkni.html",
+   "rua": null,
+   "freguesia": "Pedrouços",
+   "concelho": "Porto",
+   "area_m2": 70,
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/ouftnll3c2qy2-PT/image;s=1024x768",
+   "lat": 41.18109,
+   "lon": -8.58782,
+   "dist_km": 0.8073023965146172,
+   "tempo_min": 9.687628758175407,
+   "geo_preciso": false,
+   "uid": "olx:675023220",
+   "first_seen": "2026-12-04T06:55:20+00:00",
+   "notified": true,
+   "last_seen": "2026-12-04T06:55:20+00:00"
+  },
+  {
+   "site": "imovirtual",
+   "site_id": "19335393",
+   "titulo": "T2 em Paranhos, numa localização estratégica do Porto.",
+   "tipologia": "T2",
+   "preco": 1100,
+   "url": "https://www.imovirtual.com/pt/anuncio/t2-em-paranhos-numa-localizacao-estrategica-do-porto-ID1j81b",
+   "rua": "Rua Doutor Eduardo Santos Silva",
+   "freguesia": null,
+   "concelho": null,
+   "area_m2": 78,
+   "imagem": null,
+   "lat": 41.1804522,
+   "lon": -8.5841365,
+   "dist_km": 0.8403409421108301,
+   "tempo_min": 10.084091305329961,
+   "geo_preciso": true,
+   "uid": "imovirtual:19335393",
+   "first_seen": "2026-12-04T06:55:08+00:00",
+   "notified": true,
+   "last_seen": "2026-12-04T06:55:08+00:00"
+  },
   {
    "site": "olx",
    "site_id": "674937360",
@@ -59,7 +147,7 @@
    "uid": "olx:674027162",
    "first_seen": "2026-11-29T00:55:49+00:00",
    "notified": true,
-   "last_seen": "2026-12-03T08:28:31+00:00"
+   "last_seen": "2026-12-04T06:55:21+00:00"
   },
   {
    "site": "olx",
@@ -279,7 +367,7 @@
    "uid": "imovirtual:19359664",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-12-03T08:28:23+00:00"
+   "last_seen": "2026-12-04T06:55:07+00:00"
   },
   {
    "site": "imovirtual",
@@ -565,7 +653,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-03T08:28:23+00:00"
+   "last_seen": "2026-12-04T06:55:07+00:00"
   },
   {
    "site": "casasapo",
@@ -609,7 +697,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-03T08:28:23+00:00"
+   "last_seen": "2026-12-04T06:55:08+00:00"
   },
   {
    "site": "casasapo",
@@ -653,7 +741,7 @@
    "uid": "imovirtual:19333354",
    "first_seen": "2026-11-02T21:03:51+00:00",
    "notified": true,
-   "last_seen": "2026-12-03T08:28:23+00:00"
+   "last_seen": "2026-12-04T06:55:08+00:00"
   },
   {
    "site": "casasapo",
@@ -741,7 +829,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-03T08:28:23+00:00"
+   "last_seen": "2026-12-04T06:55:08+00:00"
   },
   {
    "site": "imovirtual",
@@ -785,7 +873,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-03T08:28:23+00:00"
+   "last_seen": "2026-12-04T06:55:08+00:00"
   },
   {
    "site": "imovirtual",
