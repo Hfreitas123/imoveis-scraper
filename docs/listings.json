@@ -13,10 +13,54 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-05T12:56:35+00:00",
-  "total": 44
+  "generated_at": "2026-12-05T21:03:44+00:00",
+  "total": 46
  },
  "listings": [
+  {
+   "site": "olx",
+   "site_id": "676017729",
+   "titulo": "T2+1 São João - Igual a Novo - disponível 30/nov",
+   "tipologia": "T2",
+   "preco": 1150,
+   "url": "https://www.olx.pt/d/anuncio/t2-1-so-joo-igual-a-novo-disponvel-30-nov-IDJKw5L.html",
+   "rua": null,
+   "freguesia": "São Mamede De Infesta E Senhora Da Hora",
+   "concelho": "Porto",
+   "area_m2": 115,
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/0d7m0pi3ri653-PT/image;s=1024x768",
+   "lat": 41.18571,
+   "lon": -8.59814,
+   "dist_km": 1.8275657460483585,
+   "tempo_min": 21.9307889525803,
+   "geo_preciso": true,
+   "uid": "olx:676017729",
+   "first_seen": "2026-12-05T21:03:37+00:00",
+   "notified": true,
+   "last_seen": "2026-12-05T21:03:37+00:00"
+  },
+  {
+   "site": "olx",
+   "site_id": "674133040",
+   "titulo": "T2Kit com terraço junto ao Hotel Axis - S. Mamede Infesta, Matosinhos",
+   "tipologia": "T2",
+   "preco": 1150,
+   "url": "https://www.olx.pt/d/anuncio/t2kit-com-terrao-junto-ao-hotel-axis-s-mamede-infesta-matosinhos-IDJCANy.html",
+   "rua": null,
+   "freguesia": "São Mamede De Infesta E Senhora Da Hora",
+   "concelho": "Porto",
+   "area_m2": 70,
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/wcutvy9kflzu3-PT/image;s=1280x853",
+   "lat": 41.187477,
+   "lon": -8.5976925,
+   "dist_km": 2.0137994957430814,
+   "tempo_min": 24.165593948916975,
+   "geo_preciso": true,
+   "uid": "olx:674133040",
+   "first_seen": "2026-12-05T21:03:37+00:00",
+   "notified": true,
+   "last_seen": "2026-12-05T21:03:37+00:00"
+  },
   {
    "site": "olx",
    "site_id": "668032272",
@@ -37,7 +81,7 @@
    "uid": "olx:668032272",
    "first_seen": "2026-12-05T12:56:32+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:32+00:00"
+   "last_seen": "2026-12-05T21:03:37+00:00"
   },
   {
    "site": "olx",
@@ -59,7 +103,7 @@
    "uid": "olx:675116873",
    "first_seen": "2026-12-04T15:31:22+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:32+00:00"
+   "last_seen": "2026-12-05T21:03:37+00:00"
   },
   {
    "site": "olx",
@@ -81,7 +125,7 @@
    "uid": "olx:675062450",
    "first_seen": "2026-12-04T15:31:22+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:32+00:00"
+   "last_seen": "2026-12-05T21:03:37+00:00"
   },
   {
    "site": "olx",
@@ -125,7 +169,7 @@
    "uid": "olx:672047337",
    "first_seen": "2026-12-04T06:55:21+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:32+00:00"
+   "last_seen": "2026-12-05T21:03:37+00:00"
   },
   {
    "site": "olx",
@@ -147,7 +191,7 @@
    "uid": "olx:675039725",
    "first_seen": "2026-12-04T06:55:20+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:32+00:00"
+   "last_seen": "2026-12-05T21:03:37+00:00"
   },
   {
    "site": "olx",
@@ -169,7 +213,7 @@
    "uid": "olx:675023220",
    "first_seen": "2026-12-04T06:55:20+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:32+00:00"
+   "last_seen": "2026-12-05T21:03:37+00:00"
   },
   {
    "site": "imovirtual",
@@ -191,7 +235,7 @@
    "uid": "imovirtual:19335393",
    "first_seen": "2026-12-04T06:55:08+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:24+00:00"
+   "last_seen": "2026-12-05T21:03:29+00:00"
   },
   {
    "site": "olx",
@@ -235,7 +279,7 @@
    "uid": "olx:674027162",
    "first_seen": "2026-11-29T00:55:49+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:32+00:00"
+   "last_seen": "2026-12-05T21:03:37+00:00"
   },
   {
    "site": "olx",
@@ -411,7 +455,7 @@
    "uid": "casasapo:1e8692be-e2ad-11f1-9aaf-060000000054",
    "first_seen": "2026-11-17T22:02:07+00:00",
    "notified": true,
-   "last_seen": "2026-12-04T15:31:29+00:00"
+   "last_seen": "2026-12-05T21:03:44+00:00"
   },
   {
    "site": "olx",
@@ -455,7 +499,7 @@
    "uid": "imovirtual:19359664",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:24+00:00"
+   "last_seen": "2026-12-05T21:03:29+00:00"
   },
   {
    "site": "imovirtual",
@@ -741,7 +785,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:24+00:00"
+   "last_seen": "2026-12-05T21:03:29+00:00"
   },
   {
    "site": "casasapo",
@@ -763,7 +807,7 @@
    "uid": "casasapo:86400a45-dcaf-4787-942c-8702c1c188ad",
    "first_seen": "2026-11-09T17:58:34+00:00",
    "notified": true,
-   "last_seen": "2026-12-04T15:31:29+00:00"
+   "last_seen": "2026-12-05T21:03:44+00:00"
   },
   {
    "site": "imovirtual",
@@ -785,7 +829,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:24+00:00"
+   "last_seen": "2026-12-05T21:03:29+00:00"
   },
   {
    "site": "casasapo",
@@ -829,7 +873,7 @@
    "uid": "imovirtual:19333354",
    "first_seen": "2026-11-02T21:03:51+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:24+00:00"
+   "last_seen": "2026-12-05T21:03:29+00:00"
   },
   {
    "site": "casasapo",
@@ -917,7 +961,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:24+00:00"
+   "last_seen": "2026-12-05T21:03:29+00:00"
   },
   {
    "site": "imovirtual",
@@ -961,7 +1005,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-05T12:56:24+00:00"
+   "last_seen": "2026-12-05T21:03:29+00:00"
   },
   {
    "site": "imovirtual",
