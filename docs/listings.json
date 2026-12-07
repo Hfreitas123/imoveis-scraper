@@ -13,7 +13,7 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-06T19:40:16+00:00",
+  "generated_at": "2026-12-07T01:35:59+00:00",
   "total": 46
  },
  "listings": [
@@ -37,7 +37,7 @@
    "uid": "olx:676017729",
    "first_seen": "2026-12-05T21:03:37+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:13+00:00"
+   "last_seen": "2026-12-07T01:35:56+00:00"
   },
   {
    "site": "olx",
@@ -59,7 +59,7 @@
    "uid": "olx:674133040",
    "first_seen": "2026-12-05T21:03:37+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:13+00:00"
+   "last_seen": "2026-12-07T01:35:56+00:00"
   },
   {
    "site": "olx",
@@ -81,7 +81,7 @@
    "uid": "olx:668032272",
    "first_seen": "2026-12-05T12:56:32+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:13+00:00"
+   "last_seen": "2026-12-07T01:35:56+00:00"
   },
   {
    "site": "olx",
@@ -103,7 +103,7 @@
    "uid": "olx:675116873",
    "first_seen": "2026-12-04T15:31:22+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:13+00:00"
+   "last_seen": "2026-12-07T01:35:56+00:00"
   },
   {
    "site": "olx",
@@ -125,7 +125,7 @@
    "uid": "olx:675062450",
    "first_seen": "2026-12-04T15:31:22+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:13+00:00"
+   "last_seen": "2026-12-07T01:35:56+00:00"
   },
   {
    "site": "olx",
@@ -169,7 +169,7 @@
    "uid": "olx:672047337",
    "first_seen": "2026-12-04T06:55:21+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:13+00:00"
+   "last_seen": "2026-12-07T01:35:56+00:00"
   },
   {
    "site": "olx",
@@ -191,7 +191,7 @@
    "uid": "olx:675039725",
    "first_seen": "2026-12-04T06:55:20+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:13+00:00"
+   "last_seen": "2026-12-07T01:35:56+00:00"
   },
   {
    "site": "olx",
@@ -213,7 +213,7 @@
    "uid": "olx:675023220",
    "first_seen": "2026-12-04T06:55:20+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:13+00:00"
+   "last_seen": "2026-12-07T01:35:56+00:00"
   },
   {
    "site": "imovirtual",
@@ -235,7 +235,7 @@
    "uid": "imovirtual:19335393",
    "first_seen": "2026-12-04T06:55:08+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:05+00:00"
+   "last_seen": "2026-12-07T01:35:49+00:00"
   },
   {
    "site": "olx",
@@ -499,7 +499,7 @@
    "uid": "imovirtual:19359664",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:05+00:00"
+   "last_seen": "2026-12-07T01:35:49+00:00"
   },
   {
    "site": "imovirtual",
@@ -587,7 +587,7 @@
    "uid": "olx:673427961",
    "first_seen": "2026-11-16T22:38:45+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:13+00:00"
+   "last_seen": "2026-12-07T01:35:56+00:00"
   },
   {
    "site": "olx",
@@ -785,7 +785,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:05+00:00"
+   "last_seen": "2026-12-07T01:35:49+00:00"
   },
   {
    "site": "casasapo",
@@ -829,7 +829,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:05+00:00"
+   "last_seen": "2026-12-07T01:35:49+00:00"
   },
   {
    "site": "casasapo",
@@ -873,7 +873,7 @@
    "uid": "imovirtual:19333354",
    "first_seen": "2026-11-02T21:03:51+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:05+00:00"
+   "last_seen": "2026-12-07T01:35:49+00:00"
   },
   {
    "site": "casasapo",
@@ -961,7 +961,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:05+00:00"
+   "last_seen": "2026-12-07T01:35:49+00:00"
   },
   {
    "site": "imovirtual",
@@ -1005,7 +1005,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-06T19:40:05+00:00"
+   "last_seen": "2026-12-07T01:35:49+00:00"
   },
   {
    "site": "imovirtual",
