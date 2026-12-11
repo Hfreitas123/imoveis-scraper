@@ -13,8 +13,8 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-11T04:08:29+00:00",
-  "total": 48
+  "generated_at": "2026-12-11T21:34:36+00:00",
+  "total": 47
  },
  "listings": [
   {
@@ -37,7 +37,7 @@
    "uid": "olx:676150404",
    "first_seen": "2026-12-11T04:08:27+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:27+00:00"
+   "last_seen": "2026-12-11T21:34:30+00:00"
   },
   {
    "site": "olx",
@@ -103,7 +103,7 @@
    "uid": "olx:676017729",
    "first_seen": "2026-12-05T21:03:37+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:27+00:00"
+   "last_seen": "2026-12-11T21:34:30+00:00"
   },
   {
    "site": "olx",
@@ -125,7 +125,7 @@
    "uid": "olx:674133040",
    "first_seen": "2026-12-05T21:03:37+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:27+00:00"
+   "last_seen": "2026-12-11T21:34:30+00:00"
   },
   {
    "site": "olx",
@@ -147,7 +147,7 @@
    "uid": "olx:668032272",
    "first_seen": "2026-12-05T12:56:32+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:27+00:00"
+   "last_seen": "2026-12-11T21:34:30+00:00"
   },
   {
    "site": "olx",
@@ -160,7 +160,7 @@
    "freguesia": "Campanhã",
    "concelho": "Porto",
    "area_m2": 14,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/sexx1znpscyk3-PT/image;s=1200x900",
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/o1fz6u98jevd3-PT/image;s=1200x900",
    "lat": 41.168034,
    "lon": -8.581432,
    "dist_km": 1.3086831072491911,
@@ -169,7 +169,7 @@
    "uid": "olx:675116873",
    "first_seen": "2026-12-04T15:31:22+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:27+00:00"
+   "last_seen": "2026-12-11T21:34:30+00:00"
   },
   {
    "site": "olx",
@@ -182,7 +182,7 @@
    "freguesia": "Pedrouços",
    "concelho": "Porto",
    "area_m2": 88,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/4a24rbx73hwa2-PT/image;s=1280x853",
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/t4g055w8d9tp-PT/image;s=1280x853",
    "lat": 41.18422,
    "lon": -8.59146,
    "dist_km": 1.3073772349843762,
@@ -191,7 +191,7 @@
    "uid": "olx:675062450",
    "first_seen": "2026-12-04T15:31:22+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:27+00:00"
+   "last_seen": "2026-12-11T21:34:30+00:00"
   },
   {
    "site": "olx",
@@ -301,7 +301,7 @@
    "uid": "imovirtual:19335393",
    "first_seen": "2026-12-04T06:55:08+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:20+00:00"
+   "last_seen": "2026-12-11T21:34:22+00:00"
   },
   {
    "site": "olx",
@@ -565,7 +565,7 @@
    "uid": "imovirtual:19359664",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:20+00:00"
+   "last_seen": "2026-12-11T21:34:22+00:00"
   },
   {
    "site": "imovirtual",
@@ -622,7 +622,7 @@
    "freguesia": "Paranhos",
    "concelho": "Porto",
    "area_m2": 10,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/c2tkuwsz1n4h1-PT/image;s=768x1024",
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/w6c943clxjum2-PT/image;s=768x1024",
    "lat": 41.173607,
    "lon": -8.606201,
    "dist_km": 1.9768713164160774,
@@ -631,7 +631,7 @@
    "uid": "olx:675362039",
    "first_seen": "2026-11-16T22:38:45+00:00",
    "notified": true,
-   "last_seen": "2026-11-23T13:51:49+00:00"
+   "last_seen": "2026-12-11T21:34:30+00:00"
   },
   {
    "site": "olx",
@@ -653,7 +653,7 @@
    "uid": "olx:673427961",
    "first_seen": "2026-11-16T22:38:45+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:27+00:00"
+   "last_seen": "2026-12-11T21:34:30+00:00"
   },
   {
    "site": "olx",
@@ -811,28 +811,6 @@
   },
   {
    "site": "imovirtual",
-   "site_id": "9000062306",
-   "titulo": "Apartamento com 2 quartos - localizado em Paranhos Porto",
-   "tipologia": "T2",
-   "preco": 850,
-   "url": "https://www.imovirtual.com/pt/anuncio/apartamento-com-2-quartos-localizado-em-paranhos-porto-ID1jcAs",
-   "rua": "Largo Igreja de Paranhos",
-   "freguesia": null,
-   "concelho": null,
-   "area_m2": 10,
-   "imagem": null,
-   "lat": 41.1736667,
-   "lon": -8.6055733,
-   "dist_km": 1.9080367470221113,
-   "tempo_min": 22.896440964265334,
-   "geo_preciso": true,
-   "uid": "imovirtual:9000062306",
-   "first_seen": "2026-11-11T18:11:56+00:00",
-   "notified": true,
-   "last_seen": "2026-11-11T18:11:56+00:00"
-  },
-  {
-   "site": "imovirtual",
    "site_id": "19352956",
    "titulo": "Apartamento com 2 quartos - localizado em Paranhos Porto",
    "tipologia": "T2",
@@ -851,7 +829,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:20+00:00"
+   "last_seen": "2026-12-11T21:34:22+00:00"
   },
   {
    "site": "casasapo",
@@ -895,7 +873,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:20+00:00"
+   "last_seen": "2026-12-11T21:34:22+00:00"
   },
   {
    "site": "casasapo",
@@ -939,7 +917,7 @@
    "uid": "imovirtual:19333354",
    "first_seen": "2026-11-02T21:03:51+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:20+00:00"
+   "last_seen": "2026-12-11T21:34:22+00:00"
   },
   {
    "site": "casasapo",
@@ -1027,7 +1005,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:20+00:00"
+   "last_seen": "2026-12-11T21:34:22+00:00"
   },
   {
    "site": "imovirtual",
@@ -1049,7 +1027,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T04:08:20+00:00"
+   "last_seen": "2026-12-11T21:34:22+00:00"
   },
   {
    "site": "imovirtual",
