@@ -13,10 +13,32 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-11T21:34:36+00:00",
-  "total": 47
+  "generated_at": "2026-12-12T11:36:47+00:00",
+  "total": 45
  },
  "listings": [
+  {
+   "site": "olx",
+   "site_id": "674953195",
+   "titulo": "Apartamento T2 na Rua dos Caldeireiros",
+   "tipologia": "T2",
+   "preco": 930,
+   "url": "https://www.olx.pt/d/anuncio/apartamento-t2-na-rua-dos-caldeireiros-IDJG29R.html",
+   "rua": null,
+   "freguesia": "Paranhos",
+   "concelho": "Porto",
+   "area_m2": 70,
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/qgt1095uv88r1-PT/image;s=567x1008",
+   "lat": 41.17627,
+   "lon": -8.60747,
+   "dist_km": 2.098468035484104,
+   "tempo_min": 25.18161642580925,
+   "geo_preciso": false,
+   "uid": "olx:674953195",
+   "first_seen": "2026-12-12T11:36:41+00:00",
+   "notified": true,
+   "last_seen": "2026-12-12T11:36:41+00:00"
+  },
   {
    "site": "olx",
    "site_id": "676150404",
@@ -37,7 +59,7 @@
    "uid": "olx:676150404",
    "first_seen": "2026-12-11T04:08:27+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:30+00:00"
+   "last_seen": "2026-12-12T11:36:40+00:00"
   },
   {
    "site": "olx",
@@ -103,7 +125,7 @@
    "uid": "olx:676017729",
    "first_seen": "2026-12-05T21:03:37+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:30+00:00"
+   "last_seen": "2026-12-12T11:36:41+00:00"
   },
   {
    "site": "olx",
@@ -125,7 +147,7 @@
    "uid": "olx:674133040",
    "first_seen": "2026-12-05T21:03:37+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:30+00:00"
+   "last_seen": "2026-12-12T11:36:41+00:00"
   },
   {
    "site": "olx",
@@ -147,7 +169,7 @@
    "uid": "olx:668032272",
    "first_seen": "2026-12-05T12:56:32+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:30+00:00"
+   "last_seen": "2026-12-12T11:36:41+00:00"
   },
   {
    "site": "olx",
@@ -169,7 +191,7 @@
    "uid": "olx:675116873",
    "first_seen": "2026-12-04T15:31:22+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:30+00:00"
+   "last_seen": "2026-12-12T11:36:41+00:00"
   },
   {
    "site": "olx",
@@ -301,7 +323,7 @@
    "uid": "imovirtual:19335393",
    "first_seen": "2026-12-04T06:55:08+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:22+00:00"
+   "last_seen": "2026-12-12T11:36:33+00:00"
   },
   {
    "site": "olx",
@@ -565,7 +587,7 @@
    "uid": "imovirtual:19359664",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:22+00:00"
+   "last_seen": "2026-12-12T11:36:33+00:00"
   },
   {
    "site": "imovirtual",
@@ -631,7 +653,7 @@
    "uid": "olx:675362039",
    "first_seen": "2026-11-16T22:38:45+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:30+00:00"
+   "last_seen": "2026-12-12T11:36:41+00:00"
   },
   {
    "site": "olx",
@@ -653,7 +675,7 @@
    "uid": "olx:673427961",
    "first_seen": "2026-11-16T22:38:45+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:30+00:00"
+   "last_seen": "2026-12-12T11:36:41+00:00"
   },
   {
    "site": "olx",
@@ -767,50 +789,6 @@
   },
   {
    "site": "imovirtual",
-   "site_id": "9000062308",
-   "titulo": "Apartamento com 2 quartos - localizado em Paranhos Porto",
-   "tipologia": "T2",
-   "preco": 850,
-   "url": "https://www.imovirtual.com/pt/anuncio/apartamento-com-2-quartos-localizado-em-paranhos-porto-ID1jcAs",
-   "rua": "Largo Igreja de Paranhos",
-   "freguesia": null,
-   "concelho": null,
-   "area_m2": 10,
-   "imagem": null,
-   "lat": 41.1736667,
-   "lon": -8.6055733,
-   "dist_km": 1.9080367470221113,
-   "tempo_min": 22.896440964265334,
-   "geo_preciso": true,
-   "uid": "imovirtual:9000062308",
-   "first_seen": "2026-11-12T08:57:34+00:00",
-   "notified": true,
-   "last_seen": "2026-11-12T08:57:34+00:00"
-  },
-  {
-   "site": "imovirtual",
-   "site_id": "9000062307",
-   "titulo": "Apartamento com 2 quartos - localizado em Paranhos Porto",
-   "tipologia": "T2",
-   "preco": 850,
-   "url": "https://www.imovirtual.com/pt/anuncio/apartamento-com-2-quartos-localizado-em-paranhos-porto-ID1jcAs",
-   "rua": "Largo Igreja de Paranhos",
-   "freguesia": null,
-   "concelho": null,
-   "area_m2": 10,
-   "imagem": null,
-   "lat": 41.1736667,
-   "lon": -8.6055733,
-   "dist_km": 1.9080367470221113,
-   "tempo_min": 22.896440964265334,
-   "geo_preciso": true,
-   "uid": "imovirtual:9000062307",
-   "first_seen": "2026-11-12T01:09:13+00:00",
-   "notified": true,
-   "last_seen": "2026-11-12T01:09:13+00:00"
-  },
-  {
-   "site": "imovirtual",
    "site_id": "19352956",
    "titulo": "Apartamento com 2 quartos - localizado em Paranhos Porto",
    "tipologia": "T2",
@@ -829,7 +807,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:22+00:00"
+   "last_seen": "2026-12-12T11:36:33+00:00"
   },
   {
    "site": "casasapo",
@@ -873,7 +851,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:22+00:00"
+   "last_seen": "2026-12-12T11:36:33+00:00"
   },
   {
    "site": "casasapo",
@@ -917,7 +895,7 @@
    "uid": "imovirtual:19333354",
    "first_seen": "2026-11-02T21:03:51+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:22+00:00"
+   "last_seen": "2026-12-12T11:36:33+00:00"
   },
   {
    "site": "casasapo",
@@ -940,28 +918,6 @@
    "first_seen": "2026-10-31T14:01:39+00:00",
    "notified": true,
    "last_seen": "2026-11-18T03:57:18+00:00"
-  },
-  {
-   "site": "imovirtual",
-   "site_id": "19309222",
-   "titulo": "T2 com varanda e elevador em Paranhos, junto à Costa Cabral",
-   "tipologia": "T2",
-   "preco": 1100,
-   "url": "https://www.imovirtual.com/pt/anuncio/t2-com-varanda-e-elevador-em-paranhos-junto-a-costa-cabral-ID1j1d4",
-   "rua": "4200-262 | Paranhos, Porto, Rua Diogo Cão",
-   "freguesia": null,
-   "concelho": null,
-   "area_m2": 85,
-   "imagem": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjgybXVwdGdwY3I5bjMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.hoaX4f20wz1cuen8g-xn4iOcyKfKZl-Dj4IabhmVvMg/image;s=655x491;q=80",
-   "lat": 41.1846879,
-   "lon": -8.6058664,
-   "dist_km": 2.334372055419443,
-   "tempo_min": 28.012464665033317,
-   "geo_preciso": true,
-   "uid": "imovirtual:19309222",
-   "first_seen": "2026-10-14T19:03:30+00:00",
-   "notified": true,
-   "last_seen": "2026-11-12T08:57:34+00:00"
   },
   {
    "site": "imovirtual",
@@ -1005,7 +961,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:22+00:00"
+   "last_seen": "2026-12-12T11:36:33+00:00"
   },
   {
    "site": "imovirtual",
@@ -1027,7 +983,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-11T21:34:22+00:00"
+   "last_seen": "2026-12-12T11:36:33+00:00"
   },
   {
    "site": "imovirtual",
