@@ -13,7 +13,7 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-16T01:44:24+00:00",
+  "generated_at": "2026-12-16T12:59:37+00:00",
   "total": 45
  },
  "listings": [
@@ -37,7 +37,7 @@
    "uid": "olx:674953195",
    "first_seen": "2026-12-12T11:36:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-16T01:44:18+00:00"
+   "last_seen": "2026-12-16T12:59:14+00:00"
   },
   {
    "site": "olx",
@@ -59,7 +59,7 @@
    "uid": "olx:676150404",
    "first_seen": "2026-12-11T04:08:27+00:00",
    "notified": true,
-   "last_seen": "2026-12-16T01:44:18+00:00"
+   "last_seen": "2026-12-16T12:59:14+00:00"
   },
   {
    "site": "olx",
@@ -323,7 +323,7 @@
    "uid": "imovirtual:19335393",
    "first_seen": "2026-12-04T06:55:08+00:00",
    "notified": true,
-   "last_seen": "2026-12-16T01:44:10+00:00"
+   "last_seen": "2026-12-16T12:59:08+00:00"
   },
   {
    "site": "olx",
@@ -587,7 +587,7 @@
    "uid": "imovirtual:19359664",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-12-16T01:44:10+00:00"
+   "last_seen": "2026-12-16T12:59:08+00:00"
   },
   {
    "site": "imovirtual",
@@ -644,7 +644,7 @@
    "freguesia": "Paranhos",
    "concelho": "Porto",
    "area_m2": 10,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/qpdwk3b08yr61-PT/image;s=768x1024",
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/2zquklr13sov-PT/image;s=768x1024",
    "lat": 41.173607,
    "lon": -8.606201,
    "dist_km": 1.9768713164160774,
@@ -653,7 +653,7 @@
    "uid": "olx:675362039",
    "first_seen": "2026-11-16T22:38:45+00:00",
    "notified": true,
-   "last_seen": "2026-12-16T01:44:18+00:00"
+   "last_seen": "2026-12-16T12:59:14+00:00"
   },
   {
    "site": "olx",
@@ -763,7 +763,7 @@
    "uid": "olx:673582740",
    "first_seen": "2026-11-16T22:38:44+00:00",
    "notified": true,
-   "last_seen": "2026-12-16T01:44:18+00:00"
+   "last_seen": "2026-12-16T12:59:14+00:00"
   },
   {
    "site": "olx",
@@ -807,7 +807,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-16T01:44:10+00:00"
+   "last_seen": "2026-12-16T12:59:08+00:00"
   },
   {
    "site": "casasapo",
@@ -851,7 +851,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-16T01:44:10+00:00"
+   "last_seen": "2026-12-16T12:59:08+00:00"
   },
   {
    "site": "casasapo",
@@ -961,7 +961,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-16T01:44:10+00:00"
+   "last_seen": "2026-12-16T12:59:08+00:00"
   },
   {
    "site": "imovirtual",
@@ -983,7 +983,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-16T01:44:10+00:00"
+   "last_seen": "2026-12-16T12:59:08+00:00"
   },
   {
    "site": "imovirtual",
