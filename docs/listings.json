@@ -13,8 +13,8 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-19T17:58:53+00:00",
-  "total": 47
+  "generated_at": "2026-12-19T20:53:55+00:00",
+  "total": 46
  },
  "listings": [
   {
@@ -37,7 +37,7 @@
    "uid": "olx:676274532",
    "first_seen": "2026-12-18T13:30:17+00:00",
    "notified": true,
-   "last_seen": "2026-12-19T17:58:30+00:00"
+   "last_seen": "2026-12-19T20:53:32+00:00"
   },
   {
    "site": "olx",
@@ -59,7 +59,7 @@
    "uid": "olx:676271436",
    "first_seen": "2026-12-18T00:01:26+00:00",
    "notified": true,
-   "last_seen": "2026-12-19T17:58:30+00:00"
+   "last_seen": "2026-12-19T20:53:32+00:00"
   },
   {
    "site": "olx",
@@ -81,7 +81,7 @@
    "uid": "olx:676263877",
    "first_seen": "2026-12-17T15:29:40+00:00",
    "notified": true,
-   "last_seen": "2026-12-19T17:58:30+00:00"
+   "last_seen": "2026-12-19T20:53:32+00:00"
   },
   {
    "site": "olx",
@@ -103,7 +103,7 @@
    "uid": "olx:674953195",
    "first_seen": "2026-12-12T11:36:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-19T17:58:30+00:00"
+   "last_seen": "2026-12-19T20:53:32+00:00"
   },
   {
    "site": "olx",
@@ -389,7 +389,7 @@
    "uid": "imovirtual:19335393",
    "first_seen": "2026-12-04T06:55:08+00:00",
    "notified": true,
-   "last_seen": "2026-12-19T17:58:23+00:00"
+   "last_seen": "2026-12-19T20:53:25+00:00"
   },
   {
    "site": "olx",
@@ -631,7 +631,7 @@
    "uid": "olx:675507053",
    "first_seen": "2026-11-17T22:02:00+00:00",
    "notified": true,
-   "last_seen": "2026-12-19T17:58:30+00:00"
+   "last_seen": "2026-12-19T20:53:32+00:00"
   },
   {
    "site": "imovirtual",
@@ -653,7 +653,7 @@
    "uid": "imovirtual:19359664",
    "first_seen": "2026-11-17T22:01:52+00:00",
    "notified": true,
-   "last_seen": "2026-12-19T17:58:23+00:00"
+   "last_seen": "2026-12-19T20:53:25+00:00"
   },
   {
    "site": "imovirtual",
@@ -745,28 +745,6 @@
   },
   {
    "site": "olx",
-   "site_id": "674760706",
-   "titulo": "Apartamento t2 arrendar",
-   "tipologia": "T2",
-   "preco": 990,
-   "url": "https://www.olx.pt/d/anuncio/apartamento-t2-arrendar-IDJFe5c.html",
-   "rua": null,
-   "freguesia": "Paranhos",
-   "concelho": "Porto",
-   "area_m2": 75,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/22cdot17etoi1-PT/image;s=1824x1368",
-   "lat": 41.17627,
-   "lon": -8.60747,
-   "dist_km": 2.098468035484104,
-   "tempo_min": 25.18161642580925,
-   "geo_preciso": false,
-   "uid": "olx:674760706",
-   "first_seen": "2026-11-16T22:38:44+00:00",
-   "notified": true,
-   "last_seen": "2026-11-19T19:15:32+00:00"
-  },
-  {
-   "site": "olx",
    "site_id": "673655237",
    "titulo": "T2 Arrendamento | Rio Tinto | Areosa | Suite | Varanda | Garagem Box",
    "tipologia": "T2",
@@ -829,7 +807,7 @@
    "uid": "olx:673582740",
    "first_seen": "2026-11-16T22:38:44+00:00",
    "notified": true,
-   "last_seen": "2026-12-19T17:58:30+00:00"
+   "last_seen": "2026-12-19T20:53:32+00:00"
   },
   {
    "site": "olx",
@@ -873,7 +851,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-19T17:58:23+00:00"
+   "last_seen": "2026-12-19T20:53:25+00:00"
   },
   {
    "site": "casasapo",
@@ -917,7 +895,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-19T17:58:23+00:00"
+   "last_seen": "2026-12-19T20:53:25+00:00"
   },
   {
    "site": "casasapo",
@@ -1005,7 +983,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-19T17:58:23+00:00"
+   "last_seen": "2026-12-19T20:53:25+00:00"
   },
   {
    "site": "imovirtual",
