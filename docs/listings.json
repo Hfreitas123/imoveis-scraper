@@ -13,10 +13,32 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-21T08:05:19+00:00",
-  "total": 45
+  "generated_at": "2026-12-21T18:23:21+00:00",
+  "total": 46
  },
  "listings": [
+  {
+   "site": "olx",
+   "site_id": "676320782",
+   "titulo": "T2 Ao Metro Marques ou Combatentes/R. Constituição",
+   "tipologia": "T2",
+   "preco": 900,
+   "url": "https://www.olx.pt/d/anuncio/t2-ao-metro-marques-ou-combatentes-r-constituio-IDJLLWI.html",
+   "rua": null,
+   "freguesia": "Bonfim",
+   "concelho": "Porto",
+   "area_m2": 80,
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/gbaozw29fmkd2-PT/image;s=720x480",
+   "lat": 41.1613,
+   "lon": -8.599361,
+   "dist_km": 2.386114970548836,
+   "tempo_min": 28.633379646586032,
+   "geo_preciso": true,
+   "uid": "olx:676320782",
+   "first_seen": "2026-12-21T18:23:15+00:00",
+   "notified": true,
+   "last_seen": "2026-12-21T18:23:15+00:00"
+  },
   {
    "site": "olx",
    "site_id": "676274532",
@@ -37,7 +59,7 @@
    "uid": "olx:676274532",
    "first_seen": "2026-12-18T13:30:17+00:00",
    "notified": true,
-   "last_seen": "2026-12-21T08:04:57+00:00"
+   "last_seen": "2026-12-21T18:23:15+00:00"
   },
   {
    "site": "olx",
@@ -59,7 +81,7 @@
    "uid": "olx:676271436",
    "first_seen": "2026-12-18T00:01:26+00:00",
    "notified": true,
-   "last_seen": "2026-12-21T08:04:57+00:00"
+   "last_seen": "2026-12-21T18:23:15+00:00"
   },
   {
    "site": "olx",
@@ -81,7 +103,7 @@
    "uid": "olx:676263877",
    "first_seen": "2026-12-17T15:29:40+00:00",
    "notified": true,
-   "last_seen": "2026-12-21T08:04:57+00:00"
+   "last_seen": "2026-12-21T18:23:15+00:00"
   },
   {
    "site": "olx",
@@ -389,7 +411,7 @@
    "uid": "imovirtual:19335393",
    "first_seen": "2026-12-04T06:55:08+00:00",
    "notified": true,
-   "last_seen": "2026-12-21T08:04:50+00:00"
+   "last_seen": "2026-12-21T18:23:08+00:00"
   },
   {
    "site": "olx",
@@ -807,7 +829,7 @@
    "uid": "olx:673582740",
    "first_seen": "2026-11-16T22:38:44+00:00",
    "notified": true,
-   "last_seen": "2026-12-21T08:04:57+00:00"
+   "last_seen": "2026-12-21T18:23:15+00:00"
   },
   {
    "site": "olx",
@@ -851,7 +873,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-21T08:04:50+00:00"
+   "last_seen": "2026-12-21T18:23:08+00:00"
   },
   {
    "site": "casasapo",
@@ -873,7 +895,7 @@
    "uid": "casasapo:86400a45-dcaf-4787-942c-8702c1c188ad",
    "first_seen": "2026-11-09T17:58:34+00:00",
    "notified": true,
-   "last_seen": "2026-12-20T19:01:30+00:00"
+   "last_seen": "2026-12-21T18:23:21+00:00"
   },
   {
    "site": "imovirtual",
@@ -895,7 +917,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-21T08:04:50+00:00"
+   "last_seen": "2026-12-21T18:23:08+00:00"
   },
   {
    "site": "imovirtual",
@@ -961,7 +983,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-21T08:04:50+00:00"
+   "last_seen": "2026-12-21T18:23:08+00:00"
   },
   {
    "site": "imovirtual",
@@ -983,7 +1005,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-21T08:04:50+00:00"
+   "last_seen": "2026-12-21T18:23:08+00:00"
   },
   {
    "site": "imovirtual",
