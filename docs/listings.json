@@ -13,8 +13,8 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-23T08:01:44+00:00",
-  "total": 45
+  "generated_at": "2026-12-23T16:07:01+00:00",
+  "total": 44
  },
  "listings": [
   {
@@ -37,7 +37,7 @@
    "uid": "imovirtual:18945293",
    "first_seen": "2026-12-22T16:18:54+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T08:01:13+00:00"
+   "last_seen": "2026-12-23T16:06:30+00:00"
   },
   {
    "site": "olx",
@@ -59,7 +59,7 @@
    "uid": "olx:676320782",
    "first_seen": "2026-12-21T18:23:15+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T08:01:21+00:00"
+   "last_seen": "2026-12-23T16:06:38+00:00"
   },
   {
    "site": "olx",
@@ -81,7 +81,7 @@
    "uid": "olx:676274532",
    "first_seen": "2026-12-18T13:30:17+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T08:01:21+00:00"
+   "last_seen": "2026-12-23T16:06:38+00:00"
   },
   {
    "site": "olx",
@@ -103,7 +103,7 @@
    "uid": "olx:676271436",
    "first_seen": "2026-12-18T00:01:26+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T08:01:21+00:00"
+   "last_seen": "2026-12-23T16:06:38+00:00"
   },
   {
    "site": "olx",
@@ -125,7 +125,7 @@
    "uid": "olx:676263877",
    "first_seen": "2026-12-17T15:29:40+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T08:01:21+00:00"
+   "last_seen": "2026-12-23T16:06:38+00:00"
   },
   {
    "site": "olx",
@@ -147,7 +147,7 @@
    "uid": "olx:674953195",
    "first_seen": "2026-12-12T11:36:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-20T08:52:28+00:00"
+   "last_seen": "2026-12-23T16:06:38+00:00"
   },
   {
    "site": "olx",
@@ -789,28 +789,6 @@
   },
   {
    "site": "olx",
-   "site_id": "673602332",
-   "titulo": "T2 Mobilado para Arrendamento na Areosa – Porto",
-   "tipologia": "T2",
-   "preco": 1000,
-   "url": "https://www.olx.pt/d/anuncio/t2-mobilado-para-arrendamento-na-areosa-porto-IDJAmJK.html",
-   "rua": null,
-   "freguesia": "Paranhos",
-   "concelho": "Porto",
-   "area_m2": 80,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/u97qvsm0oiuw-PT/image;s=1280x800",
-   "lat": 41.16882,
-   "lon": -8.590799,
-   "dist_km": 1.0076733128252384,
-   "tempo_min": 12.09207975390286,
-   "geo_preciso": true,
-   "uid": "olx:673602332",
-   "first_seen": "2026-11-16T22:38:44+00:00",
-   "notified": true,
-   "last_seen": "2026-11-23T13:51:49+00:00"
-  },
-  {
-   "site": "olx",
    "site_id": "673582740",
    "titulo": "T2 à Antas- vistas desafogadas- roupeiros e cozinha equipada",
    "tipologia": "T2",
@@ -829,7 +807,7 @@
    "uid": "olx:673582740",
    "first_seen": "2026-11-16T22:38:44+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T08:01:21+00:00"
+   "last_seen": "2026-12-23T16:06:38+00:00"
   },
   {
    "site": "olx",
@@ -873,7 +851,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T08:01:13+00:00"
+   "last_seen": "2026-12-23T16:06:30+00:00"
   },
   {
    "site": "casasapo",
@@ -917,7 +895,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T08:01:13+00:00"
+   "last_seen": "2026-12-23T16:06:30+00:00"
   },
   {
    "site": "imovirtual",
@@ -961,7 +939,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T08:01:13+00:00"
+   "last_seen": "2026-12-23T16:06:30+00:00"
   },
   {
    "site": "imovirtual",
@@ -983,7 +961,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T08:01:13+00:00"
+   "last_seen": "2026-12-23T16:06:30+00:00"
   },
   {
    "site": "imovirtual",
