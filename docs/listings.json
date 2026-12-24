@@ -13,8 +13,8 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-23T21:43:05+00:00",
-  "total": 44
+  "generated_at": "2026-12-24T02:03:37+00:00",
+  "total": 43
  },
  "listings": [
   {
@@ -37,7 +37,7 @@
    "uid": "imovirtual:18945293",
    "first_seen": "2026-12-22T16:18:54+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T21:42:36+00:00"
+   "last_seen": "2026-12-24T02:03:06+00:00"
   },
   {
    "site": "olx",
@@ -59,7 +59,7 @@
    "uid": "olx:676320782",
    "first_seen": "2026-12-21T18:23:15+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T21:42:43+00:00"
+   "last_seen": "2026-12-24T02:03:14+00:00"
   },
   {
    "site": "olx",
@@ -81,7 +81,7 @@
    "uid": "olx:676274532",
    "first_seen": "2026-12-18T13:30:17+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T21:42:43+00:00"
+   "last_seen": "2026-12-24T02:03:14+00:00"
   },
   {
    "site": "olx",
@@ -103,7 +103,7 @@
    "uid": "olx:676271436",
    "first_seen": "2026-12-18T00:01:26+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T21:42:43+00:00"
+   "last_seen": "2026-12-24T02:03:14+00:00"
   },
   {
    "site": "olx",
@@ -125,7 +125,7 @@
    "uid": "olx:676263877",
    "first_seen": "2026-12-17T15:29:40+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T21:42:43+00:00"
+   "last_seen": "2026-12-24T02:03:14+00:00"
   },
   {
    "site": "olx",
@@ -767,28 +767,6 @@
   },
   {
    "site": "olx",
-   "site_id": "673655237",
-   "titulo": "T2 Arrendamento | Rio Tinto | Areosa | Suite | Varanda | Garagem Box",
-   "tipologia": "T2",
-   "preco": 1100,
-   "url": "https://www.olx.pt/d/anuncio/t2-arrendamento-rio-tinto-areosa-suite-varanda-garagem-box-IDJAAw3.html",
-   "rua": null,
-   "freguesia": "Rio Tinto",
-   "concelho": "Porto",
-   "area_m2": 104,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/lz02q2iomzq8-PT/image;s=1000x667",
-   "lat": 41.18863,
-   "lon": -8.58065,
-   "dist_km": 2.0668047274647776,
-   "tempo_min": 24.80165672957733,
-   "geo_preciso": false,
-   "uid": "olx:673655237",
-   "first_seen": "2026-11-16T22:38:44+00:00",
-   "notified": true,
-   "last_seen": "2026-11-24T01:23:00+00:00"
-  },
-  {
-   "site": "olx",
    "site_id": "673582740",
    "titulo": "T2 à Antas- vistas desafogadas- roupeiros e cozinha equipada",
    "tipologia": "T2",
@@ -807,7 +785,7 @@
    "uid": "olx:673582740",
    "first_seen": "2026-11-16T22:38:44+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T21:42:43+00:00"
+   "last_seen": "2026-12-24T02:03:14+00:00"
   },
   {
    "site": "olx",
@@ -851,7 +829,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T21:42:36+00:00"
+   "last_seen": "2026-12-24T02:03:06+00:00"
   },
   {
    "site": "casasapo",
@@ -895,7 +873,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T21:42:36+00:00"
+   "last_seen": "2026-12-24T02:03:06+00:00"
   },
   {
    "site": "imovirtual",
@@ -939,7 +917,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T21:42:36+00:00"
+   "last_seen": "2026-12-24T02:03:06+00:00"
   },
   {
    "site": "imovirtual",
@@ -961,7 +939,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-23T21:42:36+00:00"
+   "last_seen": "2026-12-24T02:03:06+00:00"
   },
   {
    "site": "imovirtual",
