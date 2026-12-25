@@ -13,8 +13,8 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-25T01:59:35+00:00",
-  "total": 42
+  "generated_at": "2026-12-25T08:38:48+00:00",
+  "total": 41
  },
  "listings": [
   {
@@ -37,7 +37,7 @@
    "uid": "imovirtual:18945293",
    "first_seen": "2026-12-22T16:18:54+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T01:59:04+00:00"
+   "last_seen": "2026-12-25T08:38:16+00:00"
   },
   {
    "site": "olx",
@@ -59,7 +59,7 @@
    "uid": "olx:676320782",
    "first_seen": "2026-12-21T18:23:15+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T01:59:12+00:00"
+   "last_seen": "2026-12-25T08:38:25+00:00"
   },
   {
    "site": "olx",
@@ -81,7 +81,7 @@
    "uid": "olx:676274532",
    "first_seen": "2026-12-18T13:30:17+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T01:59:12+00:00"
+   "last_seen": "2026-12-25T08:38:25+00:00"
   },
   {
    "site": "olx",
@@ -103,7 +103,7 @@
    "uid": "olx:676271436",
    "first_seen": "2026-12-18T00:01:26+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T01:59:12+00:00"
+   "last_seen": "2026-12-25T08:38:25+00:00"
   },
   {
    "site": "olx",
@@ -125,7 +125,7 @@
    "uid": "olx:676263877",
    "first_seen": "2026-12-17T15:29:40+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T01:59:12+00:00"
+   "last_seen": "2026-12-25T08:38:25+00:00"
   },
   {
    "site": "olx",
@@ -679,28 +679,6 @@
   },
   {
    "site": "olx",
-   "site_id": "675402245",
-   "titulo": "T2 com 95 m², varanda e vista desafogada | Paranhos, Porto",
-   "tipologia": "T2",
-   "preco": 1100,
-   "url": "https://www.olx.pt/d/anuncio/t2-com-95-m-varanda-e-vista-desafogada-paranhos-porto-IDJHUYB.html",
-   "rua": null,
-   "freguesia": "Paranhos",
-   "concelho": "Porto",
-   "area_m2": 85,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/znnq88yk8dzv1-PT/image;s=1151x1024",
-   "lat": 41.167366,
-   "lon": -8.590582,
-   "dist_km": 1.2056229656528918,
-   "tempo_min": 14.467475587834702,
-   "geo_preciso": true,
-   "uid": "olx:675402245",
-   "first_seen": "2026-11-16T22:38:45+00:00",
-   "notified": true,
-   "last_seen": "2026-11-25T04:41:37+00:00"
-  },
-  {
-   "site": "olx",
    "site_id": "675362039",
    "titulo": "Apartamento com 2 quartos - localizado em Paranhos Porto",
    "tipologia": "T2",
@@ -807,7 +785,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T01:59:04+00:00"
+   "last_seen": "2026-12-25T08:38:16+00:00"
   },
   {
    "site": "casasapo",
@@ -851,7 +829,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T01:59:04+00:00"
+   "last_seen": "2026-12-25T08:38:16+00:00"
   },
   {
    "site": "imovirtual",
@@ -895,7 +873,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T01:59:04+00:00"
+   "last_seen": "2026-12-25T08:38:16+00:00"
   },
   {
    "site": "imovirtual",
@@ -917,7 +895,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T01:59:04+00:00"
+   "last_seen": "2026-12-25T08:38:16+00:00"
   },
   {
    "site": "imovirtual",
