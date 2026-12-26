@@ -13,7 +13,7 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-25T21:45:29+00:00",
+  "generated_at": "2026-12-26T01:55:54+00:00",
   "total": 42
  },
  "listings": [
@@ -37,7 +37,7 @@
    "uid": "olx:674880194",
    "first_seen": "2026-12-25T21:45:06+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T21:45:06+00:00"
+   "last_seen": "2026-12-26T01:55:31+00:00"
   },
   {
    "site": "olx",
@@ -59,7 +59,7 @@
    "uid": "olx:675759288",
    "first_seen": "2026-12-25T21:45:06+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T21:45:06+00:00"
+   "last_seen": "2026-12-26T01:55:31+00:00"
   },
   {
    "site": "imovirtual",
@@ -81,7 +81,7 @@
    "uid": "imovirtual:18945293",
    "first_seen": "2026-12-22T16:18:54+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T21:44:59+00:00"
+   "last_seen": "2026-12-26T01:55:23+00:00"
   },
   {
    "site": "olx",
@@ -103,7 +103,7 @@
    "uid": "olx:676320782",
    "first_seen": "2026-12-21T18:23:15+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T21:45:06+00:00"
+   "last_seen": "2026-12-26T01:55:31+00:00"
   },
   {
    "site": "olx",
@@ -125,7 +125,7 @@
    "uid": "olx:676274532",
    "first_seen": "2026-12-18T13:30:17+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T21:45:06+00:00"
+   "last_seen": "2026-12-26T01:55:31+00:00"
   },
   {
    "site": "olx",
@@ -147,7 +147,7 @@
    "uid": "olx:676271436",
    "first_seen": "2026-12-18T00:01:26+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T21:45:06+00:00"
+   "last_seen": "2026-12-26T01:55:31+00:00"
   },
   {
    "site": "olx",
@@ -169,7 +169,7 @@
    "uid": "olx:676263877",
    "first_seen": "2026-12-17T15:29:40+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T21:45:06+00:00"
+   "last_seen": "2026-12-26T01:55:31+00:00"
   },
   {
    "site": "olx",
@@ -807,7 +807,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T21:44:59+00:00"
+   "last_seen": "2026-12-26T01:55:23+00:00"
   },
   {
    "site": "casasapo",
@@ -851,7 +851,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T21:44:59+00:00"
+   "last_seen": "2026-12-26T01:55:23+00:00"
   },
   {
    "site": "imovirtual",
@@ -895,7 +895,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T21:44:59+00:00"
+   "last_seen": "2026-12-26T01:55:23+00:00"
   },
   {
    "site": "imovirtual",
@@ -917,7 +917,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-25T21:44:59+00:00"
+   "last_seen": "2026-12-26T01:55:23+00:00"
   },
   {
    "site": "imovirtual",
