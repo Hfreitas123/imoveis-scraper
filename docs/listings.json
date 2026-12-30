@@ -13,8 +13,8 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-30T01:00:29+00:00",
-  "total": 41
+  "generated_at": "2026-12-30T07:42:54+00:00",
+  "total": 37
  },
  "listings": [
   {
@@ -37,7 +37,7 @@
    "uid": "olx:676412906",
    "first_seen": "2026-12-29T03:19:04+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T01:00:06+00:00"
+   "last_seen": "2026-12-30T07:42:31+00:00"
   },
   {
    "site": "olx",
@@ -81,7 +81,7 @@
    "uid": "olx:675759288",
    "first_seen": "2026-12-25T21:45:06+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T01:00:06+00:00"
+   "last_seen": "2026-12-30T07:42:31+00:00"
   },
   {
    "site": "imovirtual",
@@ -103,7 +103,7 @@
    "uid": "imovirtual:18945293",
    "first_seen": "2026-12-22T16:18:54+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T00:59:59+00:00"
+   "last_seen": "2026-12-30T07:42:24+00:00"
   },
   {
    "site": "olx",
@@ -125,7 +125,7 @@
    "uid": "olx:676320782",
    "first_seen": "2026-12-21T18:23:15+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T01:00:06+00:00"
+   "last_seen": "2026-12-30T07:42:31+00:00"
   },
   {
    "site": "olx",
@@ -191,7 +191,7 @@
    "uid": "olx:676263877",
    "first_seen": "2026-12-17T15:29:40+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T01:00:06+00:00"
+   "last_seen": "2026-12-30T07:42:31+00:00"
   },
   {
    "site": "olx",
@@ -503,28 +503,6 @@
   },
   {
    "site": "olx",
-   "site_id": "674937360",
-   "titulo": "Comfortable 2 bedroom apartment in Porto",
-   "tipologia": "T2",
-   "preco": 1080,
-   "url": "https://www.olx.pt/d/anuncio/comfortable-2-bedroom-apartment-in-porto-IDJFY2s.html",
-   "rua": null,
-   "freguesia": "Bonfim",
-   "concelho": "Porto",
-   "area_m2": 88,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/xenw1uqvb4p91-PT/image;s=850x568",
-   "lat": 41.16513,
-   "lon": -8.600558,
-   "dist_km": 2.014474030479734,
-   "tempo_min": 24.17368836575681,
-   "geo_preciso": true,
-   "uid": "olx:674937360",
-   "first_seen": "2026-11-29T17:18:13+00:00",
-   "notified": true,
-   "last_seen": "2026-11-30T05:07:31+00:00"
-  },
-  {
-   "site": "olx",
    "site_id": "674027162",
    "titulo": "Aluguer de apartamento T2 perto Hospital são João",
    "tipologia": "T2",
@@ -543,51 +521,7 @@
    "uid": "olx:674027162",
    "first_seen": "2026-11-29T00:55:49+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T01:00:06+00:00"
-  },
-  {
-   "site": "olx",
-   "site_id": "675845342",
-   "titulo": "t2  mobilado ao metro do heroismo",
-   "tipologia": "T2",
-   "preco": 750,
-   "url": "https://www.olx.pt/d/anuncio/t2-mobilado-ao-metro-do-heroismo-IDJJMfk.html",
-   "rua": null,
-   "freguesia": "Paranhos",
-   "concelho": "Porto",
-   "area_m2": 70,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/wqvdfefrtu573-PT/image;s=2048x1536",
-   "lat": 41.17627,
-   "lon": -8.60747,
-   "dist_km": 2.098468035484104,
-   "tempo_min": 25.18161642580925,
-   "geo_preciso": false,
-   "uid": "olx:675845342",
-   "first_seen": "2026-11-28T02:22:22+00:00",
-   "notified": true,
-   "last_seen": "2026-11-30T05:07:31+00:00"
-  },
-  {
-   "site": "olx",
-   "site_id": "675651514",
-   "titulo": "Aluguer  T2 junto ao polo universitário",
-   "tipologia": "T2",
-   "preco": 1050,
-   "url": "https://www.olx.pt/d/anuncio/aluguer-t2-junto-ao-polo-universitrio-IDJIXP4.html",
-   "rua": null,
-   "freguesia": "Paranhos",
-   "concelho": "Porto",
-   "area_m2": 80,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/8jf0dipgn1l42-PT/image;s=1280x960",
-   "lat": 41.173244,
-   "lon": -8.60553,
-   "dist_km": 1.9129020902321732,
-   "tempo_min": 22.954825082786076,
-   "geo_preciso": false,
-   "uid": "olx:675651514",
-   "first_seen": "2026-11-22T01:47:45+00:00",
-   "notified": true,
-   "last_seen": "2026-11-30T05:07:31+00:00"
+   "last_seen": "2026-12-30T07:42:31+00:00"
   },
   {
    "site": "olx",
@@ -678,28 +612,6 @@
    "last_seen": "2026-12-20T22:57:09+00:00"
   },
   {
-   "site": "imovirtual",
-   "site_id": "19329233",
-   "titulo": "Comfortable 2 bedroom apartment in Porto",
-   "tipologia": "T2",
-   "preco": 1080,
-   "url": "https://www.imovirtual.com/pt/anuncio/comfortable-2-bedroom-apartment-in-porto-ID1j6pP",
-   "rua": "Rua de Costa Cabral",
-   "freguesia": null,
-   "concelho": null,
-   "area_m2": 88,
-   "imagem": null,
-   "lat": 41.1767527,
-   "lon": -8.5854101,
-   "dist_km": 0.35340868229952876,
-   "tempo_min": 4.240904187594345,
-   "geo_preciso": true,
-   "uid": "imovirtual:19329233",
-   "first_seen": "2026-11-17T22:01:52+00:00",
-   "notified": true,
-   "last_seen": "2026-11-30T05:07:25+00:00"
-  },
-  {
    "site": "olx",
    "site_id": "675362039",
    "titulo": "Apartamento com 2 quartos - localizado em Paranhos Porto",
@@ -785,7 +697,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T00:59:59+00:00"
+   "last_seen": "2026-12-30T07:42:24+00:00"
   },
   {
    "site": "casasapo",
@@ -829,7 +741,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T00:59:59+00:00"
+   "last_seen": "2026-12-30T07:42:24+00:00"
   },
   {
    "site": "imovirtual",
@@ -873,7 +785,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T00:59:59+00:00"
+   "last_seen": "2026-12-30T07:42:24+00:00"
   },
   {
    "site": "imovirtual",
@@ -895,7 +807,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T00:59:59+00:00"
+   "last_seen": "2026-12-30T07:42:24+00:00"
   },
   {
    "site": "imovirtual",
