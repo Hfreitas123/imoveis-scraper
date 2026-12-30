@@ -13,8 +13,8 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-30T15:39:52+00:00",
-  "total": 37
+  "generated_at": "2026-12-30T21:44:17+00:00",
+  "total": 36
  },
  "listings": [
   {
@@ -81,7 +81,7 @@
    "uid": "olx:675759288",
    "first_seen": "2026-12-25T21:45:06+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T15:39:45+00:00"
+   "last_seen": "2026-12-30T21:43:54+00:00"
   },
   {
    "site": "imovirtual",
@@ -103,7 +103,7 @@
    "uid": "imovirtual:18945293",
    "first_seen": "2026-12-22T16:18:54+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T15:39:38+00:00"
+   "last_seen": "2026-12-30T21:43:47+00:00"
   },
   {
    "site": "olx",
@@ -125,7 +125,7 @@
    "uid": "olx:676320782",
    "first_seen": "2026-12-21T18:23:15+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T15:39:45+00:00"
+   "last_seen": "2026-12-30T21:43:54+00:00"
   },
   {
    "site": "olx",
@@ -191,7 +191,7 @@
    "uid": "olx:676263877",
    "first_seen": "2026-12-17T15:29:40+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T15:39:45+00:00"
+   "last_seen": "2026-12-30T21:43:54+00:00"
   },
   {
    "site": "olx",
@@ -521,7 +521,7 @@
    "uid": "olx:674027162",
    "first_seen": "2026-11-29T00:55:49+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T15:39:45+00:00"
+   "last_seen": "2026-12-30T21:43:54+00:00"
   },
   {
    "site": "olx",
@@ -697,7 +697,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T15:39:38+00:00"
+   "last_seen": "2026-12-30T21:43:47+00:00"
   },
   {
    "site": "casasapo",
@@ -741,7 +741,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T15:39:38+00:00"
+   "last_seen": "2026-12-30T21:43:47+00:00"
   },
   {
    "site": "imovirtual",
@@ -785,7 +785,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T15:39:38+00:00"
+   "last_seen": "2026-12-30T21:43:47+00:00"
   },
   {
    "site": "imovirtual",
@@ -807,29 +807,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-30T15:39:38+00:00"
-  },
-  {
-   "site": "imovirtual",
-   "site_id": "19192706",
-   "titulo": "Apartamento T2 para arrendamento",
-   "tipologia": "T2",
-   "preco": 900,
-   "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t2-para-arrendamento-ID1ivTM",
-   "rua": "Rua Areosa",
-   "freguesia": null,
-   "concelho": null,
-   "area_m2": 66,
-   "imagem": null,
-   "lat": 41.1775668,
-   "lon": -8.5916668,
-   "dist_km": 0.47920819164416467,
-   "tempo_min": 5.750498299729976,
-   "geo_preciso": true,
-   "uid": "imovirtual:19192706",
-   "first_seen": "2026-07-13T14:27:58+00:00",
-   "notified": true,
-   "last_seen": "2026-11-30T17:46:30+00:00"
+   "last_seen": "2026-12-30T21:43:47+00:00"
   }
  ]
 }
