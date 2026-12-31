@@ -13,8 +13,8 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2026-12-31T02:02:13+00:00",
-  "total": 36
+  "generated_at": "2026-12-31T09:58:19+00:00",
+  "total": 35
  },
  "listings": [
   {
@@ -81,7 +81,7 @@
    "uid": "olx:675759288",
    "first_seen": "2026-12-25T21:45:06+00:00",
    "notified": true,
-   "last_seen": "2026-12-31T02:01:50+00:00"
+   "last_seen": "2026-12-31T09:58:12+00:00"
   },
   {
    "site": "imovirtual",
@@ -103,7 +103,7 @@
    "uid": "imovirtual:18945293",
    "first_seen": "2026-12-22T16:18:54+00:00",
    "notified": true,
-   "last_seen": "2026-12-31T02:01:40+00:00"
+   "last_seen": "2026-12-31T09:58:05+00:00"
   },
   {
    "site": "olx",
@@ -125,7 +125,7 @@
    "uid": "olx:676320782",
    "first_seen": "2026-12-21T18:23:15+00:00",
    "notified": true,
-   "last_seen": "2026-12-31T02:01:50+00:00"
+   "last_seen": "2026-12-31T09:58:12+00:00"
   },
   {
    "site": "olx",
@@ -191,7 +191,7 @@
    "uid": "olx:676263877",
    "first_seen": "2026-12-17T15:29:40+00:00",
    "notified": true,
-   "last_seen": "2026-12-31T02:01:50+00:00"
+   "last_seen": "2026-12-31T09:58:12+00:00"
   },
   {
    "site": "olx",
@@ -521,29 +521,7 @@
    "uid": "olx:674027162",
    "first_seen": "2026-11-29T00:55:49+00:00",
    "notified": true,
-   "last_seen": "2026-12-31T02:01:50+00:00"
-  },
-  {
-   "site": "olx",
-   "site_id": "675537158",
-   "titulo": "REF#3587 -T2kit junto ao Hospital de São João, São Mamede",
-   "tipologia": "T2",
-   "preco": 1150,
-   "url": "https://www.olx.pt/d/anuncio/ref-3587-t2kit-junto-ao-hospital-de-so-joo-so-mamede-IDJIu4C.html",
-   "rua": null,
-   "freguesia": "São Mamede De Infesta E Senhora Da Hora",
-   "concelho": "Porto",
-   "area_m2": 70,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/cafgl01ga3yp2-PT/image;s=1280x960",
-   "lat": 41.186447,
-   "lon": -8.597874,
-   "dist_km": 1.8983445392690526,
-   "tempo_min": 22.78013447122863,
-   "geo_preciso": true,
-   "uid": "olx:675537158",
-   "first_seen": "2026-11-20T18:08:14+00:00",
-   "notified": true,
-   "last_seen": "2026-12-01T08:07:17+00:00"
+   "last_seen": "2026-12-31T09:58:12+00:00"
   },
   {
    "site": "casasapo",
@@ -697,7 +675,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2026-12-31T02:01:40+00:00"
+   "last_seen": "2026-12-31T09:58:05+00:00"
   },
   {
    "site": "casasapo",
@@ -741,7 +719,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2026-12-31T02:01:40+00:00"
+   "last_seen": "2026-12-31T09:58:05+00:00"
   },
   {
    "site": "imovirtual",
@@ -785,7 +763,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2026-12-31T02:01:40+00:00"
+   "last_seen": "2026-12-31T09:58:05+00:00"
   },
   {
    "site": "imovirtual",
@@ -807,7 +785,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2026-12-31T02:01:40+00:00"
+   "last_seen": "2026-12-31T09:58:05+00:00"
   }
  ]
 }
