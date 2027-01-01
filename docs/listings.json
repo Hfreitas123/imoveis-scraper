@@ -13,10 +13,32 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2027-01-01T11:59:10+00:00",
-  "total": 35
+  "generated_at": "2027-01-01T19:29:28+00:00",
+  "total": 36
  },
  "listings": [
+  {
+   "site": "olx",
+   "site_id": "676310007",
+   "titulo": "T2 Mobilado 1100€ Constituição, rua Zambeze",
+   "tipologia": "T2",
+   "preco": 1100,
+   "url": "https://www.olx.pt/d/anuncio/t2-mobilado-1100-constituio-rua-zambeze-IDJLJ7W.html",
+   "rua": null,
+   "freguesia": "Paranhos",
+   "concelho": "Porto",
+   "area_m2": 60,
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/bwdjanisps2-PT/image;s=1600x1600",
+   "lat": 41.17627,
+   "lon": -8.60747,
+   "dist_km": 2.098468035484104,
+   "tempo_min": 25.18161642580925,
+   "geo_preciso": false,
+   "uid": "olx:676310007",
+   "first_seen": "2027-01-01T19:29:22+00:00",
+   "notified": true,
+   "last_seen": "2027-01-01T19:29:22+00:00"
+  },
   {
    "site": "olx",
    "site_id": "676412906",
@@ -81,7 +103,7 @@
    "uid": "olx:675759288",
    "first_seen": "2026-12-25T21:45:06+00:00",
    "notified": true,
-   "last_seen": "2027-01-01T11:58:47+00:00"
+   "last_seen": "2027-01-01T19:29:22+00:00"
   },
   {
    "site": "imovirtual",
@@ -103,7 +125,7 @@
    "uid": "imovirtual:18945293",
    "first_seen": "2026-12-22T16:18:54+00:00",
    "notified": true,
-   "last_seen": "2027-01-01T11:58:40+00:00"
+   "last_seen": "2027-01-01T19:29:15+00:00"
   },
   {
    "site": "olx",
@@ -125,7 +147,7 @@
    "uid": "olx:676320782",
    "first_seen": "2026-12-21T18:23:15+00:00",
    "notified": true,
-   "last_seen": "2027-01-01T11:58:47+00:00"
+   "last_seen": "2027-01-01T19:29:22+00:00"
   },
   {
    "site": "olx",
@@ -191,7 +213,7 @@
    "uid": "olx:676263877",
    "first_seen": "2026-12-17T15:29:40+00:00",
    "notified": true,
-   "last_seen": "2027-01-01T11:58:47+00:00"
+   "last_seen": "2027-01-01T19:29:22+00:00"
   },
   {
    "site": "olx",
@@ -521,7 +543,7 @@
    "uid": "olx:674027162",
    "first_seen": "2026-11-29T00:55:49+00:00",
    "notified": true,
-   "last_seen": "2027-01-01T11:58:47+00:00"
+   "last_seen": "2027-01-01T19:29:22+00:00"
   },
   {
    "site": "casasapo",
@@ -675,7 +697,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2027-01-01T11:58:40+00:00"
+   "last_seen": "2027-01-01T19:29:15+00:00"
   },
   {
    "site": "casasapo",
@@ -719,7 +741,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2027-01-01T11:58:40+00:00"
+   "last_seen": "2027-01-01T19:29:15+00:00"
   },
   {
    "site": "imovirtual",
@@ -763,7 +785,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2027-01-01T11:58:40+00:00"
+   "last_seen": "2027-01-01T19:29:15+00:00"
   },
   {
    "site": "imovirtual",
@@ -785,7 +807,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2027-01-01T11:58:40+00:00"
+   "last_seen": "2027-01-01T19:29:15+00:00"
   }
  ]
 }
