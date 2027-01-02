@@ -13,10 +13,32 @@
    "T2"
   ],
   "preco_maximo": 1150,
-  "generated_at": "2027-01-02T07:34:30+00:00",
-  "total": 36
+  "generated_at": "2027-01-02T14:57:37+00:00",
+  "total": 37
  },
  "listings": [
+  {
+   "site": "olx",
+   "site_id": "675066124",
+   "titulo": "Apartamento com 2 quartos - localizado em Paranhos Porto",
+   "tipologia": "T2",
+   "preco": 1100,
+   "url": "https://www.olx.pt/d/anuncio/apartamento-com-2-quartos-localizado-em-paranhos-porto-IDJGwxi.html",
+   "rua": null,
+   "freguesia": "Paranhos",
+   "concelho": "Porto",
+   "area_m2": 64,
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/l35x0awraha1-PT/image;s=1200x800",
+   "lat": 41.164135,
+   "lon": -8.60525,
+   "dist_km": 2.4785652596595313,
+   "tempo_min": 29.742783115914378,
+   "geo_preciso": false,
+   "uid": "olx:675066124",
+   "first_seen": "2027-01-02T14:57:14+00:00",
+   "notified": true,
+   "last_seen": "2027-01-02T14:57:14+00:00"
+  },
   {
    "site": "olx",
    "site_id": "676310007",
@@ -37,7 +59,7 @@
    "uid": "olx:676310007",
    "first_seen": "2027-01-01T19:29:22+00:00",
    "notified": true,
-   "last_seen": "2027-01-02T07:34:07+00:00"
+   "last_seen": "2027-01-02T14:57:14+00:00"
   },
   {
    "site": "olx",
@@ -103,7 +125,7 @@
    "uid": "olx:675759288",
    "first_seen": "2026-12-25T21:45:06+00:00",
    "notified": true,
-   "last_seen": "2027-01-02T07:34:07+00:00"
+   "last_seen": "2027-01-02T14:57:14+00:00"
   },
   {
    "site": "imovirtual",
@@ -125,7 +147,7 @@
    "uid": "imovirtual:18945293",
    "first_seen": "2026-12-22T16:18:54+00:00",
    "notified": true,
-   "last_seen": "2027-01-02T07:34:00+00:00"
+   "last_seen": "2027-01-02T14:57:07+00:00"
   },
   {
    "site": "olx",
@@ -147,7 +169,7 @@
    "uid": "olx:676320782",
    "first_seen": "2026-12-21T18:23:15+00:00",
    "notified": true,
-   "last_seen": "2027-01-02T07:34:07+00:00"
+   "last_seen": "2027-01-02T14:57:14+00:00"
   },
   {
    "site": "olx",
@@ -490,7 +512,7 @@
    "freguesia": "Pedrouços",
    "concelho": "Porto",
    "area_m2": 70,
-   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/ouftnll3c2qy2-PT/image;s=1024x768",
+   "imagem": "https://ireland.apollo.olxcdn.com:443/v1/files/keyg0hhu79z12-PT/image;s=1024x768",
    "lat": 41.18109,
    "lon": -8.58782,
    "dist_km": 0.8073023965146172,
@@ -499,7 +521,7 @@
    "uid": "olx:675023220",
    "first_seen": "2026-12-04T06:55:20+00:00",
    "notified": true,
-   "last_seen": "2026-12-10T10:58:13+00:00"
+   "last_seen": "2027-01-02T14:57:14+00:00"
   },
   {
    "site": "imovirtual",
@@ -543,7 +565,7 @@
    "uid": "olx:674027162",
    "first_seen": "2026-11-29T00:55:49+00:00",
    "notified": true,
-   "last_seen": "2027-01-02T07:34:07+00:00"
+   "last_seen": "2027-01-02T14:57:14+00:00"
   },
   {
    "site": "casasapo",
@@ -697,7 +719,7 @@
    "uid": "imovirtual:19352956",
    "first_seen": "2026-11-11T18:11:55+00:00",
    "notified": true,
-   "last_seen": "2027-01-02T07:34:00+00:00"
+   "last_seen": "2027-01-02T14:57:07+00:00"
   },
   {
    "site": "casasapo",
@@ -741,7 +763,7 @@
    "uid": "imovirtual:18983858",
    "first_seen": "2026-11-04T19:04:14+00:00",
    "notified": true,
-   "last_seen": "2027-01-02T07:34:00+00:00"
+   "last_seen": "2027-01-02T14:57:07+00:00"
   },
   {
    "site": "imovirtual",
@@ -785,7 +807,7 @@
    "uid": "imovirtual:19275469",
    "first_seen": "2026-09-14T15:25:41+00:00",
    "notified": true,
-   "last_seen": "2027-01-02T07:34:00+00:00"
+   "last_seen": "2027-01-02T14:57:07+00:00"
   },
   {
    "site": "imovirtual",
@@ -807,7 +829,7 @@
    "uid": "imovirtual:18945246",
    "first_seen": "2026-07-15T11:27:58+00:00",
    "notified": true,
-   "last_seen": "2027-01-02T07:34:00+00:00"
+   "last_seen": "2027-01-02T14:57:07+00:00"
   }
  ]
 }
